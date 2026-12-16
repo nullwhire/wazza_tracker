@@ -152,7 +152,7 @@ gsite,sites.google.com/view/ctfvygbuhgyftvbgyfpoiuytrftgyh,2026-10-04T01:41:45.8
 gsite,sites.google.com/view/kjvcfdswqazxcfvghjoplkjmnbvcf,2026-10-04T01:42:10.377Z,2026-10-04T01:42:10.377Z,01a10493-4b1e-70f8-82b1-9427e871e393,wazza-config
 gsite,sites.google.com/view/securespdf,2026-10-04T01:43:00.228Z,2026-10-04T01:43:00.228Z,01a10494-0a0a-74dc-a6a2-4bf2940e2f71,wazza-config
 worker,beacon-surge-sync.beacon-surge-sync.workers.dev,2026-07-23T18:00:52.094Z,2026-12-04T08:02:15.257Z,019f9023-138f-750c-89a2-2a176984b348,wazza-config
-worker,beaconoflinenew.lastfightlink.workers.dev,2026-10-07T12:43:51.163Z,2026-11-20T15:21:41.934Z,01a11664-29e9-706b-b28f-93293f24af12,wazza-config
+worker,beaconoflinenew.lastfightlink.workers.dev,2026-10-07T12:43:51.163Z,2026-12-15T15:16:38.478Z,01a11664-29e9-706b-b28f-93293f24af12,wazza-config
 worker_final,dv0psh-purv3w-azfn-b2c0-msauth3-m365svc-s3ntln-4zrfn3x-cntnrx.workers.dev,2026-10-20T00:00:00.000Z,2026-10-20T00:00:00.000Z,,levelblue-2026-10-20
 worker_final,ssosvc-m365s-kvl-dv0pshb-s3ntln-c0mply-4zrmonx-apimgwx-evnthb.workers.dev,2026-10-20T00:00:00.000Z,2026-10-20T00:00:00.000Z,,levelblue-2026-10-20
 worker_final,wndws-pip3ln-sql3-waf3-purv3-gdprsx-dfn-azfn-appsvc-0ffapx.workers.dev,2026-10-20T00:00:00.000Z,2026-10-20T00:00:00.000Z,,levelblue-2026-10-20
